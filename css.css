@@ -1,0 +1,50 @@
+body{
+    font-family: Arial, sans-serif; 
+    margin: 20px;
+    background-color: #BF124D;
+}
+
+.cont{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4px;
+    padding: 15px;
+    border: 4px solid black;
+}
+.prod{
+    width: 30%;
+    padding: 30px;
+    background-color: #FFD3D5;
+    margin: 5px;
+}
+.prod h2{
+    margin-top: 0;
+    border-bottom: 4px solid ;
+    padding-bottom: 5px;
+    font-size: 25px;
+}
+.prod p {
+    margin-top: 0;
+    color: #d09b00;
+    line-height: 1.2em;
+}
+.red{
+    border: 4px dotted #43334C;
+}
+.red h2{
+    border-bottom-color: #BF124D;
+}
+
+.cont2{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 4px;
+    padding: 15px;
+    border: 4px solid black;
+}
+.blue{
+    border: 4px dotted ;
+}
+.blue h2{
+    border-bottom-color:  crimson;
+}
